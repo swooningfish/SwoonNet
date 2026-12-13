@@ -24,7 +24,7 @@ marked below.*
 
 | Devices | Device detail | Security scan + CVEs | Active test: authorize | Active test: configure |
 |---|---|---|---|---|
-| ![Devices tab](docs/screenshots/devices.jpg) | ![Device detail with action buttons](docs/screenshots/device-detail.jpg) | ![Security scan with CVE chips](docs/screenshots/security-scan.jpg)<br><sub>*illustrative mockup*</sub> | ![Active test authorization gate](docs/screenshots/active-test-gate.jpg) | ![Active test configuration](docs/screenshots/active-test-configure.jpg) |
+| <img src="docs/screenshots/devices.jpg" width="180" alt="Devices tab"> | <img src="docs/screenshots/device-detail.jpg" width="180" alt="Device detail with action buttons"> | <img src="docs/screenshots/security-scan.jpg" width="180" alt="Security scan with CVE chips"><br><sub>*illustrative mockup*</sub> | <img src="docs/screenshots/active-test-gate.jpg" width="180" alt="Active test authorization gate"> | <img src="docs/screenshots/active-test-configure.jpg" width="180" alt="Active test configuration"> |
 
 ## Features
 
