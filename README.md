@@ -18,13 +18,13 @@ key (see [Build](#build)) so it installs straight away — no extra setup needed
 
 ## Screenshots
 
-*Captured from the real app on an Android emulator's isolated virtual network (10.0.2.0/24,
-standard Android-emulator NAT addresses) — no real device or network data. The one exception is
-marked below.*
+*Captured from the real app on an Android emulator's isolated virtual network. The Security scan
+screenshot targets small local test fixtures (fake old OpenSSH/Apache banners) set up purely to
+show genuine CVE output — not a real device or network in either case.*
 
 | Devices | Device detail | Security scan + CVEs | Active test: authorize | Active test: configure |
 |---|---|---|---|---|
-| <img src="docs/screenshots/devices.jpg" width="180" alt="Devices tab"> | <img src="docs/screenshots/device-detail.jpg" width="180" alt="Device detail with action buttons"> | <img src="docs/screenshots/security-scan.jpg" width="180" alt="Security scan with CVE chips"><br><sub>*illustrative mockup*</sub> | <img src="docs/screenshots/active-test-gate.jpg" width="180" alt="Active test authorization gate"> | <img src="docs/screenshots/active-test-configure.jpg" width="180" alt="Active test configuration"> |
+| <img src="docs/screenshots/devices.jpg" width="180" alt="Devices tab"> | <img src="docs/screenshots/device-detail.jpg" width="180" alt="Device detail with action buttons"> | <img src="docs/screenshots/security-scan.jpg" width="180" alt="Security scan with CVE chips"> | <img src="docs/screenshots/active-test-gate.jpg" width="180" alt="Active test authorization gate"> | <img src="docs/screenshots/active-test-configure.jpg" width="180" alt="Active test configuration"> |
 
 ## Features
 
